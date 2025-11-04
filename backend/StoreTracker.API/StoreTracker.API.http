@@ -1,0 +1,6 @@
+@StoreTracker.API_HostAddress = http://localhost:5298
+
+GET {{StoreTracker.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
